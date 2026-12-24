@@ -1,5 +1,5 @@
 class Secretguard < Formula
-  desc "Sub-millisecond terminal secret and privacy guard for developers and AI agents"
+  desc "Local terminal secret and privacy guard for developers and AI agents"
   homepage "https://github.com/hemanathk636/secretguard"
   version "1.0.3"
 
